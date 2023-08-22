@@ -1,1 +1,1 @@
-![AWN DB Schema](frontend/images/AWN_DB_Schema.png)
+[AWN DB Schema](https://files.slack.com/files-pri/T03GU501J-F05NVMFEA5B/image.png)
