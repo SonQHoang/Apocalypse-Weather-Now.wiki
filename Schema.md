@@ -1,3 +1,3 @@
-[AWN DB Schema](../frontend/images/schema.png)
+[AWN DB Schema](../frontend/images/AWN_DB_Schema.png)
 
  
