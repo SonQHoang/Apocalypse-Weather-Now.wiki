@@ -2,7 +2,7 @@
 
 ## Feature 1
 Stories
-Users should be able to create, edit and delete their own reports as well as view reports from other users
+Users should be able to create, edit and delete their own stories as well as view reports from other users
 CRUD
 
 ## Feature 2
@@ -13,7 +13,7 @@ CRUD
 
 ## Feature 3
 Tips
-Users should be able to create, edit and delete their own reports as well as view reports from other users
+Users should be able to create, edit and delete their own tips as well as view reports from other users
 CRD
 
 
