@@ -7,7 +7,7 @@ CRUD
 
 ## Feature 2
 Location: 
-Users can add, update, see current, and delete location
+Users can add and see their current location
 CRUD
 
 
