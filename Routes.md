@@ -5,6 +5,7 @@
 * Stories: "/stories"
 * Tips: "/tips"
 * Quiz: "/quiz
+* Survivors "/survivors"
 
 ## Backend Routes:
 
@@ -12,10 +13,12 @@
 
 * Authenticate:'/'
 * Sign up: '/signup'
-* Unauthorized: To Add
+* Unauthorized: '/unauthorized'
 
 * Login: '/'
-* User: To Add
+
+* Update Profile /'update'
+* Users /'survivors/current'
 
 * Location:'/forecast'
 
