@@ -7,7 +7,7 @@ Bonus Feature 1: Survivor Profiles:
      - Preferences for receiving alerts and updates 
 
 Bonus Feature 2: Location:
- - Users will be able to update and delete their locations
+ - Users will be able to delete their locations
 
 Bonus Feature 2: REAL NEWS / FAKE NEWS (used on comments and stories)
  - Users should be able to upvote/downvote and remove vote
